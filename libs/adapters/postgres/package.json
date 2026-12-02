@@ -1,0 +1,28 @@
+{
+  "name": "usm-adapter-postgres",
+  "version": "0.8.1",
+  "description": "Universal Schema Model — Postgres/knex adapter: knex-backed collections, the where/order_by SQL compiler, and a LISTEN/NOTIFY change source",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "dependencies": {
+    "usm-core": "^0.8.1",
+    "pg-connection-string": "^2.6.2",
+    "dataloader": "^2.2.2",
+    "object-hash": "^3.0.0"
+  },
+  "peerDependencies": {
+    "knex": "^2.4.2 || ^3.0.0",
+    "pg": "^8.11.0"
+  }
+}

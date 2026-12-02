@@ -1,0 +1,30 @@
+{
+  "name": "usm-api-graphql",
+  "version": "0.8.3",
+  "description": "Universal Schema Model — GraphQL API layer: turns a usm-core SearchSchema into Hasura-style typeDefs + resolvers (queries, aggregates, live-query and streaming subscriptions)",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "dependencies": {
+    "usm-core": "^0.8.1"
+  },
+  "peerDependencies": {
+    "graphql": "^16.6.0",
+    "@graphql-tools/schema": "^10.0.0 || ^11.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@graphql-tools/schema": {
+      "optional": true
+    }
+  }
+}

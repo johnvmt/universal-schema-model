@@ -1,0 +1,22 @@
+{
+  "name": "usm-core",
+  "version": "0.8.1",
+  "description": "Universal Schema Model — storage- and transport-agnostic core: search schema, collection/model bases, and the subscription engines (live queries and cursor-based streams)",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "dependencies": {
+    "lrucache-dataloader": "^1.1.0",
+    "object-hash": "^3.0.0"
+  }
+}
